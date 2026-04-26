@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**real-kitten205/real-kitten205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **real-kitten205**, a software craftsman.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎯 Goal: ship something useful every week
+- 🤔 Exploring new technologies
+- 🌱 Always learning new things
+- 🌟 Open source enthusiast
+- 📫 Reach me through GitHub
+
+## Tech
+
+`SQLite` `Python` `MongoDB` `TypeScript` `Nuxt`
+
+---
+
+_Monorepo skeptic._
